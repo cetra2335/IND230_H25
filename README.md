@@ -1,2 +1,2 @@
-# IND230_H25
-IND230 Prosjektmappe
+# IND320_H25
+IND320 Prosjektmappe
